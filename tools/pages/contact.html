@@ -1,0 +1,250 @@
+<main id="main">
+
+<section class="hero hero--page">
+  <div class="container">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Contact</li>
+      </ol>
+    </nav>
+    <div class="row align-items-end g-4">
+      <div class="col-lg-7">
+        <span class="eyebrow eyebrow--light">Get in touch</span>
+        <h1 class="mb-3">Free site survey. Honest recommendation.</h1>
+        <p class="lead mb-0">
+          Send a photograph and a postcode and we will tell you whether it can be repaired in
+          place. Damage on site right now? The 24/7 line is answered all year.
+        </p>
+      </div>
+      <div class="col-lg-5">
+        <div class="d-flex flex-wrap gap-2 justify-content-lg-end">
+          <a class="btn btn-accent" href="{{TEL_HREF}}"><i class="bi bi-telephone me-2"></i>{{TEL}}</a>
+          <a class="btn btn-outline-light-2" href="mailto:{{EMAIL}}">Email us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= CONTACT TILES ========================= -->
+<section class="section--tight">
+  <div class="container">
+    <h2 class="visually-hidden">How to reach us</h2>
+    <div class="row g-3">
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="contact-tile">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          <div>
+            <h3>Telephone</h3>
+            <a href="{{TEL_HREF}}">{{TEL}}</a>
+            <p>24/7 reactive call-out</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" data-reveal-delay="60">
+        <div class="contact-tile">
+          <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+            <p>Photographs welcome</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" data-reveal-delay="120">
+        <div class="contact-tile">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <div>
+            <h3>Office &amp; facility</h3>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Application+House+Prout+Industrial+Estate+Point+Road+Canvey+Island+SS8+7TJ"
+               rel="noopener">Canvey Island, Essex</a>
+            <p>Application House, SS8 7TJ</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" data-reveal-delay="180">
+        <div class="contact-tile">
+          <i class="bi bi-globe-europe-africa" aria-hidden="true"></i>
+          <div>
+            <h3>Coverage</h3>
+            <a href="services.html">UK, Ireland &amp; overseas</a>
+            <p>Nationwide mobilisation</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FORM ============================= -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-start">
+      <div class="col-lg-7 reveal">
+        <div class="form-panel">
+          <h2 class="mb-1">Request a survey or quotation</h2>
+          <p class="text-muted-2 mb-4">
+            The more detail you can give us, the more useful our first response will be.
+            Fields marked <span aria-hidden="true">*</span> are required.
+          </p>
+
+          <!-- Client-side validation only. Point `action` at your form handler
+               (e.g. Formspree, a PHP mailer or your CRM endpoint) and remove data-demo. -->
+          <form class="row g-3 needs-validation" novalidate action="#" method="post" data-demo="true">
+            <div class="alert alert-success d-none" role="status" tabindex="-1" data-form-success>
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Thank you &mdash; your enquiry has been captured. We aim to respond the same working
+              day. For anything urgent please call <a href="{{TEL_HREF}}" class="alert-link">{{TEL}}</a>.
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label" for="c-name">Your name <span aria-hidden="true">*</span></label>
+              <input class="form-control" id="c-name" name="name" type="text" autocomplete="name" required>
+              <div class="invalid-feedback">Please tell us your name.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="c-company">Company</label>
+              <input class="form-control" id="c-company" name="company" type="text" autocomplete="organization">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="c-email">Email <span aria-hidden="true">*</span></label>
+              <input class="form-control" id="c-email" name="email" type="email" autocomplete="email" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="c-phone">Telephone <span aria-hidden="true">*</span></label>
+              <input class="form-control" id="c-phone" name="phone" type="tel" autocomplete="tel" required>
+              <div class="invalid-feedback">Please give us a number we can reach you on.</div>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label" for="c-service">Service required <span aria-hidden="true">*</span></label>
+              <select class="form-select" id="c-service" name="service" required>
+                <option value="" selected disabled>Choose a service&hellip;</option>
+                <option>On-site spray repairs &amp; recoating</option>
+                <option>Curtain wall &amp; rainscreen panel repairs</option>
+                <option>Glass damage repair &amp; scratch removal</option>
+                <option>Industrial cladding, doors &amp; roofs</option>
+                <option>Shopfront recoating &amp; rebranding</option>
+                <option>Intumescent &amp; fire retardant coatings</option>
+                <option>Composite panel repairs</option>
+                <option>Anodised &amp; architectural steelwork</option>
+                <option>Suspended ceiling restoration</option>
+                <option>Restorative cleaning &amp; SMART repairs</option>
+                <option>Training enquiry</option>
+                <option>Something else / not sure</option>
+              </select>
+              <div class="invalid-feedback">Please choose the closest service.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="c-postcode">Site postcode</label>
+              <input class="form-control" id="c-postcode" name="postcode" type="text"
+                     autocomplete="postal-code" placeholder="e.g. EC2N 4AY">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label" for="c-urgency">How urgent is it?</label>
+              <select class="form-select" id="c-urgency" name="urgency">
+                <option value="" selected>Not specified</option>
+                <option>Emergency &mdash; damage on site now</option>
+                <option>Within two weeks</option>
+                <option>This quarter</option>
+                <option>Budget pricing / planning stage</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="c-access">Access available</label>
+              <select class="form-select" id="c-access" name="access">
+                <option value="" selected>Not specified</option>
+                <option>Ground level</option>
+                <option>Scaffold in place</option>
+                <option>MEWP / cherry picker</option>
+                <option>Mast climber or cradle</option>
+                <option>Rope access required</option>
+                <option>Unknown &mdash; please advise</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label" for="c-message">Tell us about the damage <span aria-hidden="true">*</span></label>
+              <textarea class="form-control" id="c-message" name="message" rows="5" required
+                        placeholder="What is damaged, how much of it, what finish is on it now, and when do you need it done?"></textarea>
+              <div class="invalid-feedback">A short description helps us respond usefully.</div>
+              <div class="form-text">
+                Photographs are the fastest way to get an answer &mdash; email them to
+                <a href="mailto:{{EMAIL}}">{{EMAIL}}</a> and quote your name.
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="c-consent" name="consent" required>
+                <label class="form-check-label small" for="c-consent">
+                  I am happy for ARS UK Ltd to contact me about this enquiry. <span aria-hidden="true">*</span>
+                </label>
+                <div class="invalid-feedback">Please confirm we can reply to you.</div>
+              </div>
+            </div>
+
+            <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+              <button class="btn btn-accent btn-lg" type="submit">
+                <i class="bi bi-send me-2"></i>Send enquiry
+              </button>
+              <span class="small text-muted-2">Or call <a href="{{TEL_HREF}}">{{TEL}}</a></span>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-5 reveal" data-reveal-delay="80">
+        <div class="map-card mb-4">
+          <div>
+            <i class="bi bi-geo-alt-fill fs-1 mb-2 d-block" style="color:var(--ars-accent)"></i>
+            <h2 class="h5 mb-2">Application House</h2>
+            <address class="mb-3 text-muted-2">
+              Prout Industrial Estate,<br>
+              Point Road, Canvey Island,<br>
+              Essex SS8 7TJ, United Kingdom
+            </address>
+            <a class="btn btn-brand btn-sm"
+               href="https://www.google.com/maps/search/?api=1&amp;query=Application+House+Prout+Industrial+Estate+Point+Road+Canvey+Island+SS8+7TJ"
+               rel="noopener">
+              <i class="bi bi-map me-2"></i>Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="card-ars mb-4">
+          <h2 class="h5 mb-3"><i class="bi bi-clock-fill me-2" style="color:var(--ars-blue)"></i>Office hours</h2>
+          <table class="spec-table">
+            <caption class="visually-hidden">Office opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday &ndash; Friday</th><td>07:30 &ndash; 17:30</td></tr>
+              <tr><th scope="row">Saturday</th><td>By arrangement</td></tr>
+              <tr><th scope="row">Sunday</th><td>By arrangement</td></tr>
+              <tr><th scope="row">Site works</th><td>Nights, weekends &amp; shutdowns</td></tr>
+            </tbody>
+          </table>
+          <!-- PLACEHOLDER: confirm published office hours before go-live. -->
+          <p class="small text-muted-2 mt-3 mb-0">
+            Reactive call-out is available 24 hours a day, throughout the year.
+          </p>
+        </div>
+
+        <div class="card-ars" style="background:linear-gradient(140deg,var(--ars-blue-tint),var(--ars-card))">
+          <h2 class="h5 mb-2"><i class="bi bi-lightning-charge-fill me-2" style="color:var(--ars-accent)"></i>Emergency damage?</h2>
+          <p class="text-muted-2 mb-3">
+            Impact damage, vandalism or an incident that has to be made good before the building
+            reopens &mdash; call us rather than emailing.
+          </p>
+          <a class="btn btn-accent w-100" href="{{TEL_HREF}}">
+            <i class="bi bi-telephone-fill me-2"></i>{{TEL}}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>

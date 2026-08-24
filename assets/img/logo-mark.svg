@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ARS UK Ltd">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B5FA5"/>
+      <stop offset="1" stop-color="#083D6C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#lg)"/>
+  <path d="M32 14 46 48h-8.6l-2.2-5.8H20.8L18.6 48H12z" fill="#fff"/>
+  <path d="M32 27.5 27.9 37h8.2z" fill="#0B5FA5"/>
+  <path d="M12 52h40" stroke="#FF6A13" stroke-width="4" stroke-linecap="round"/>
+</svg>
